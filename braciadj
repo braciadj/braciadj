@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DJ Mzoe - Zagram wszędzie w Polsce!</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #181818;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #111;
+      padding: 40px 20px 20px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin: 0 0 10px 0;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 1.2em;
+      margin: 0 0 10px 0;
+    }
+    .offer {
+      background: #222;
+      margin: 30px auto;
+      max-width: 500px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #0008;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    .offer strong {
+      color: #ffd700;
+      font-size: 2.2em;
+      display: block;
+      margin: 12px 0;
+    }
+    .contact {
+      background: #111;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    .contact a {
+      color: #ffd700;
+      text-decoration: none;
+      font-size: 1.2em;
+      margin: 0 8px;
+      border-bottom: 1px dotted #ffd700;
+      transition: color 0.2s;
+    }
+    .contact a:hover {
+      color: #fff;
+      border-bottom: 1px solid #fff;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5em; }
+      .offer { font-size: 1em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DJ Mzoe</h1>
+    <p>Zagram wszędzie w Polsce<br>Na każdą okazję – za <strong>700 zł</strong></p>
+  </header>
+  <section class="offer">
+    <p>
+      Urodziny, wesela, firmówki, domówki, eventy – profesjonalna oprawa muzyczna!<br>
+      <strong>700 zł</strong> – niezależnie od miejsca i okazji.<br>
+      Dojazd w cenie!
+    </p>
+  </section>
+  <section class="contact">
+    <p>Rezerwuj termin:</p>
+    <a href="tel:123456789">📞 123 456 789</a>
+    <a href="mailto:djmzoe@example.com">✉️ djmzoe@example.com</a>
+    <p style="margin-top:20px;font-size:0.9em;color: #888;">
+      Instagram: <a href="https://instagram.com/djmzoe" target="_blank">@djmzoe</a>
+    </p>
+  </section>
+</body>
+</html>
